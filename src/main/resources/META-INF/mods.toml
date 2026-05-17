@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="MIT"
+
+[[dependencies.wardenbreaksout]]
+    modId="forge"
+    mandatory=true
+    versionRange="[43,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.wardenbreaksout]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.19.2,1.20)"
+    ordering="NONE"
+    side="BOTH"
+
+[[mods]]
+    modId="wardenbreaksout"
+    version="1.0.0"
+    displayName="Warden Breaks Out"
+    description='''
+Cuando el Warden recibe daño por asfixia, rompe los bloques
+que lo rodean para escapar. Rompe cualquier bloque excepto bedrock.
+'''
